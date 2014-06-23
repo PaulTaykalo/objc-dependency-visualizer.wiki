@@ -32,7 +32,8 @@ OR
 `./generate-objc-dependencies-to-json.rb -s <PROJECT_PREFIX> -t <TARGET_PREFIX>`  
 OR  
 `./generate-objc-dependencies-to-json.rb -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
-It could be smth like this
+
+Smth like this
 ```
 ~<PATH_TO_PROJECT_DERIVED_DATA>/DerivedData/<PROJECT_NAME>/Build/Intermediates/<PROJECT_NAME>.build/Release-iphonesimulator/<PROJECT_NAME>.build/Objects-normal
 ```
