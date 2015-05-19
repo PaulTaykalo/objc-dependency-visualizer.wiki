@@ -15,7 +15,7 @@ This will clone project, and run it on the latest modified project
 ```
 git clone https://github.com/PaulTaykalo/objc-dependency-visualizer.git ;
 cd objc-dependency-visualizer ;
-./generate-objc-dependencies-to-json.rb -s "" > origin.js ;
+./generate-objc-dependencies-to-json.rb -d -s "" > origin.js ;
 open index.html
 ```
 
@@ -27,11 +27,11 @@ If you want to have it for your project, proceed to next Step
 
 ### Step 2 - Build your Xcode project  
 ### Step 3 - Run ./generate-objc-dependencies-to-json.rb script  
-`./generate-objc-dependencies-to-json.rb -s <PROJECT_PREFIX>`  
+`./generate-objc-dependencies-to-json.rb -d -s <PROJECT_PREFIX>`  
 OR  
-`./generate-objc-dependencies-to-json.rb -s <PROJECT_PREFIX> -t <TARGET_PREFIX>`  
+`./generate-objc-dependencies-to-json.rb -d -s <PROJECT_PREFIX> -t <TARGET_PREFIX>`  
 OR  
-`./generate-objc-dependencies-to-json.rb -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
+`./generate-objc-dependencies-to-json.rb -d -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
 
 Smth like this
 ```
@@ -54,7 +54,7 @@ var dependencies = {
 ```
 
 ### Step 4 - Grab output from Step #3 and save it to origin.js  
-`./generate-objc-dependencies-to-json.rb -s <PROJECT_PREFIX>  > origin.js`  
+`./generate-objc-dependencies-to-json.rb -d -s <PROJECT_PREFIX>  > origin.js`  
 
 ### Step 5 - Open/Refresh index.html
 Now you should see dependency graph of your project  
