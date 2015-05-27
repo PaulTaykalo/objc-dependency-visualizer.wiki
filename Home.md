@@ -33,10 +33,20 @@ OR
 OR  
 `./generate-objc-dependencies-to-json.rb -d -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
 
-Smth like this
+
+If your DerivedData has Relative to project path like this:
+
+![relative-path.png](relative-path.png =600x)
+
+
+You may need to pass path to folder with object files: 
+`./generate-objc-dependencies-to-json.rb -d -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
+
+Your path will look this way: 
 ```
-~<PATH_TO_PROJECT_DERIVED_DATA>/DerivedData/<PROJECT_NAME>/Build/Intermediates/<PROJECT_NAME>.build/Release-iphonesimulator/<PROJECT_NAME>.build/Objects-normal
+~/<PATH_TO_PROJECT_DERIVED_DATA>/DerivedData/<PROJECT_NAME>/Build/Intermediates/<PROJECT_NAME>.build/Release-iphonesimulator/<PROJECT_NAME>.build/Objects-normal
 ```
+
 
 If you make it right, you'll see something like that  
 ```
