@@ -36,10 +36,10 @@ OR
 
 If your DerivedData has Relative to project path like this:
 
-![relative-path.png](relative-path.png =600x)
-
+[[relative-path.png]]
 
 You may need to pass path to folder with object files: 
+
 `./generate-objc-dependencies-to-json.rb -d -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
 
 Your path will look this way: 
