@@ -30,19 +30,24 @@ If you want to have it for your project, proceed to next Step
 `./generate-objc-dependencies-to-json.rb -d -s <PROJECT_PREFIX>`  
 OR  
 `./generate-objc-dependencies-to-json.rb -d -s <PROJECT_PREFIX> -t <TARGET_PREFIX>`  
-OR  
-`./generate-objc-dependencies-to-json.rb -d -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
 
+OR
 
-If your DerivedData has Relative to project path like this:
+If your DerivedData is Relative to project like this:
 
 [[relative-path.png]]
 
-You may need to pass path to folder with object files: 
+you may pass direct path to DerivedData
+
+`./generate-objc-dependencies-to-json.rb -d -D <PATH_TO_DERIVED_DATA>`
+
+OR
+
+In some weird cases, when everything described above is not working, you may need to indicate path to folder with object files: 
 
 `./generate-objc-dependencies-to-json.rb -d -p <PATH_TO_FOLDER_WITH_OBJECT_FILES>`
 
-Your path will look this way: 
+This path can look even this way: 
 ```
 ~/<PATH_TO_PROJECT_DERIVED_DATA>/DerivedData/<PROJECT_NAME>/Build/Intermediates/<PROJECT_NAME>.build/Release-iphonesimulator/<PROJECT_NAME>.build/Objects-normal
 ```
