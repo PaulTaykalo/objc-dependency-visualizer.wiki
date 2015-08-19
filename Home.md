@@ -18,6 +18,13 @@ cd objc-dependency-visualizer ;
 ./generate-objc-dependencies-to-json.rb -d -s "" > origin.js ;
 open index.html
 ```
+### Step Last -1 - For Swift projects
+```
+git clone https://github.com/PaulTaykalo/objc-dependency-visualizer.git ;
+cd objc-dependency-visualizer ;
+./generate-objc-dependencies-to-json.rb -w -s "" > origin.js ;
+open index.html
+```
 
 ### Step 0 - Download sources
 
@@ -116,4 +123,3 @@ You can go to [d3js site](http://d3js.org/) and see what else you can do with th
 
 ### Step 7 - Sharing  
 You can share your images to twitter with [#objcdependencyvisualizer](https://twitter.com/search/realtime?q=%23objcdependencyvisualizer) hashtag
-
