@@ -1,6 +1,6 @@
 ### First step - clone project :)
-git clone https://github.com/PaulTaykalo/objc-dependency-visualizer.git ;
-cd objc-dependency-visualizer
+`git clone https://github.com/PaulTaykalo/objc-dependency-visualizer.git ;
+cd objc-dependency-visualizer`
 
 ### Latest project with anything("") in project name
 `./generate-objc-dependencies-to-json.rb -d -s "" > origin.js ; open index.html`
