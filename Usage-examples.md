@@ -23,4 +23,7 @@ cd objc-dependency-visualizer`
 ### Dependencies generated from specific targets "T1" and "T2" of project with name "X"
 `./generate-objc-dependencies-to-json.rb -d -s "X" -t "T1" -t "T2" > origin.js ; open index.html`
 
+### Dependencies generated from specific subprojects "S1" and "S2" of project wit name "X"
+`./generate-objc-dependencies-to-json.rb -d -s "X" -t "S1" -t "S2" > origin.js ; open index.html`
+
 
