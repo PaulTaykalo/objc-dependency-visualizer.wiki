@@ -8,6 +8,9 @@ cd objc-dependency-visualizer`
 ### Latest Swift project with anything("") in project name
 `./generate-objc-dependencies-to-json.rb -w -s "" > origin.js ; open index.html`
 
+### Parse and show graph from passed SourceKitten doc output
+`./generate-objc-dependencies-to-json.rb -k awesome.json > origin.js ;  open index.html`
+
 ### Latest project dependencies with project name starting with "PR"
 `./generate-objc-dependencies-to-json.rb -d -s "PR" > origin.js ; open index.html`
 
