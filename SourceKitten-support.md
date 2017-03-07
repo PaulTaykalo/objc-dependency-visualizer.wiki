@@ -18,3 +18,7 @@ sourcekitten doc
 ```
 ./generate-objc-dependencies-to-json.rb -k awesome.json > origin.js
 ```
+
+## P.S.
+
+Thanks for [Swift Relationship Graph](https://github.com/Sumolari/swift-relationship-graph) project for the sourcekitten idea 
