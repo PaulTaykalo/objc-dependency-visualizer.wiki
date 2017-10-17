@@ -11,6 +11,10 @@ cd objc-dependency-visualizer`
 ### Parse and show graph from passed SourceKitten doc output
 `./generate-objc-dependencies-to-json.rb -k awesome.json > origin.js ;  open index.html`
 
+### Parse and show graph from Swift AST dump output
+[More information here](https://github.com/PaulTaykalo/objc-dependency-visualizer/wiki/Swift-AST-Support-(alpha))
+`./generate-objc-dependencies-to-json.rb --ast-file file.ast > origin.js; open index.html`
+
 ### Latest project dependencies with project name starting with "PR"
 `./generate-objc-dependencies-to-json.rb -d -s "PR" > origin.js ; open index.html`
 
