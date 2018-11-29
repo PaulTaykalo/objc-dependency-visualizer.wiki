@@ -96,7 +96,7 @@ You can show class names near each circle. For doing this, just set `show_texts_
 var width = 1024,
     height = 800;
 
-// Think about it like it's neytrons - more charge, more dinstance
+// Think about it like it's neytrons - more charge, more distance
 var default_charge_value = -100; 
 
 var default_link_distance = 20;   
@@ -108,7 +108,7 @@ var default_link_distance = 20;
 var default_link_strength = 0.5;
 
 // Should I comment this?
-var deafult_circle_radius = 10;
+var default_circle_radius = 10;
 
 // you can set it to true, but this will not help to understand what's going on
 var show_texts_near_circles = false;
